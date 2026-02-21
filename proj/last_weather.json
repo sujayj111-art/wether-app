@@ -1,0 +1,10 @@
+{
+    "city": "Delhi",
+    "temp": 25.94,
+    "feels_like": 26.05,
+    "humidity": 56,
+    "wind_speed": 3.02,
+    "description": "Clear Sky",
+    "lat": 28.6667,
+    "lon": 77.2167
+}
